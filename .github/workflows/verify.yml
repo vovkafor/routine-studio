@@ -33,8 +33,16 @@ jobs:
         run: |
           docker build -t routine-studio .
           docker run -d --name routine-studio -p 127.0.0.1:4173:4173 routine-studio
-          curl --fail --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:4173/ | grep -q 'Routine Studio'
-          docker rm -f routine-studio
+          cleanup() {
+            docker logs routine-studio || true
+            docker rm -f routine-studio || true
+          }
+          trap cleanup EXIT
+          curl --fail --silent --show-error --retry 12 --retry-all-errors --retry-delay 1 \
+            --max-time 3 --output /tmp/routine-home.html http://127.0.0.1:4173/
+          grep -q 'Routine Studio' /tmp/routine-home.html
+          curl --fail --silent --show-error --max-time 3 \
+            --output /dev/null http://127.0.0.1:4173/src/engine.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: verification-evidence
