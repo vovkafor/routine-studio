@@ -1,0 +1,8 @@
+node_modules/
+.env*
+.DS_Store
+playwright-report/
+test-results/
+_pages/
+evaluation.json
+fixture-audit.json

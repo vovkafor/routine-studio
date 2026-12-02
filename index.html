@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Turn recorded requests into evidence-backed workflows. Preview every change before anything runs.">
+  <title>Routine Studio · Workflow discovery</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/ui.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <header class="top">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">↳</span> Routine Studio</a>
+    <span class="top-meta"><span class="dot"></span> Synthetic workspace</span>
+  </header>
+  <main id="workspace">
+    <section class="intro">
+      <div class="intro-text">
+        <p class="eyebrow">WORKFLOW DISCOVERY</p>
+        <h1>See the routine.<br><em>Rehearse the change.</em></h1>
+        <p>Record how requests are handled, find the steps that repeat, and preview what a workflow would change.</p>
+      </div>
+      <div class="intro-actions"><button id="load" class="primary" type="button">Load sample recordings <span aria-hidden="true">↗</span></button><button id="record" class="quiet" type="button">Record actions</button></div>
+    </section>
+    <div class="layout">
+      <section class="rail" aria-labelledby="recordings-title">
+        <div class="rail-title"><h2 id="recordings-title">Recordings</h2><span class="count" id="trace-count">0</span></div>
+        <div id="trace-list" class="traces"></div>
+        <div class="rail-foot"><span class="dot"></span> Captured when you press Record</div>
+      </section>
+      <section class="panel" aria-label="Workflow review">
+        <div class="tabs" role="tablist" aria-label="Review stages">
+          <button id="tab-discover" type="button" role="tab" aria-selected="true" aria-controls="discover">Discovery</button>
+          <button id="tab-preview" type="button" role="tab" aria-selected="false" aria-controls="preview" tabindex="-1">Dry run</button>
+        </div>
+        <section id="discover" role="tabpanel" aria-labelledby="tab-discover" tabindex="0"></section>
+        <section id="preview" role="tabpanel" aria-labelledby="tab-preview" tabindex="0" hidden>
+          <div class="panel-heading"><p class="eyebrow">DRY RUN</p><h2>Preview a new request</h2><p>See the proposed outcome and any questions the workflow needs answered.</p></div>
+          <form id="preview-form" class="form">
+            <label for="scenario">Sample request</label>
+            <select id="scenario"><option value="5">RQ-1073 · Complete request</option><option value="6">RQ-1074 · Missing requester</option><option value="7">RQ-1075 · Unknown team</option></select>
+            <div class="form-grid">
+              <label>Title<input name="title" maxlength="240"></label>
+              <label>Requester<input name="requester" maxlength="240"></label>
+              <label>Team<input name="team" maxlength="240"></label>
+            </div>
+            <button type="submit" id="run" class="primary" disabled>Run preview <span aria-hidden="true">↗</span></button>
+          </form>
+          <div id="result"></div>
+        </section>
+      </section>
+    </div>
+    <div class="footer"><span>ROUTINE STUDIO / WORKFLOW LAB</span><button class="quiet" id="export" disabled type="button">Download audit report ↓</button></div>
+    <p id="announce" class="sr-only" role="status"></p>
+  </main>
+  <dialog id="recorder" aria-labelledby="rec-title">
+    <div class="dialog-head"><div><p class="eyebrow">TEST REQUEST INBOX</p><h2 id="rec-title">Record actions</h2></div><button type="button" class="quiet" id="close" aria-label="Close recorder">✕</button></div>
+    <label for="record-ticket">Request</label><select id="record-ticket"></select>
+    <p id="ticket-detail"></p>
+    <div id="capture" class="capture" hidden>
+      <div class="capture-tools" aria-label="Actions to record">
+        <button type="button" data-kind="open">Open request</button>
+        <button type="button" data-kind="copy" data-field="title">Copy title</button>
+        <button type="button" data-kind="copy" data-field="requester">Copy requester</button>
+        <button type="button" data-kind="inspect">Inspect timeline</button>
+        <button type="button" data-kind="note">Review notes</button>
+        <label>Category <select id="category"><option>Billing</option><option>Access</option><option>General</option></select></label>
+        <button type="button" data-kind="category">Assign category</button>
+        <button type="button" data-kind="draft">Prepare draft</button>
+      </div>
+      <ol id="capture-list"></ol>
+    </div>
+    <div class="dialog-actions"><button id="start" type="button" class="primary">Start recording</button><button id="save" type="button" class="primary" hidden>Save recording</button><button id="undo" type="button" class="quiet" hidden>Undo action</button></div>
+    <p id="rec-status" class="sr-only" role="status"></p>
+  </dialog>
+</body>
+</html>

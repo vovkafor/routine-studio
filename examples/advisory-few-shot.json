@@ -1,0 +1,164 @@
+{
+  "model": "qwen2.5:1.5b",
+  "mode": "few-shot",
+  "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "cases": 14,
+  "baselineCorrect": 8,
+  "modelCorrect": 10,
+  "validated": 11,
+  "validationRejected": 3,
+  "wallMs": {
+    "median": 185,
+    "p95": 245
+  },
+  "node": "v25.6.1",
+  "platform": "darwin",
+  "arch": "arm64",
+  "rows": [
+    {
+      "id": "requester-direct",
+      "expected": "requester",
+      "baseline": "requester",
+      "suggestion": {
+        "label": "requester",
+        "quote": "requester"
+      },
+      "wallMs": 130,
+      "outputTokens": 12
+    },
+    {
+      "id": "requester-paraphrase",
+      "expected": "requester",
+      "baseline": "none",
+      "suggestion": {
+        "label": "requester",
+        "quote": "who opened"
+      },
+      "wallMs": 198,
+      "outputTokens": 12
+    },
+    {
+      "id": "title-direct",
+      "expected": "title",
+      "baseline": "title",
+      "suggestion": {
+        "label": "title",
+        "quote": "blank"
+      },
+      "wallMs": 159,
+      "outputTokens": 10
+    },
+    {
+      "id": "title-paraphrase",
+      "expected": "title",
+      "baseline": "none",
+      "suggestion": {
+        "label": "title",
+        "quote": "short name"
+      },
+      "wallMs": 179,
+      "outputTokens": 11
+    },
+    {
+      "id": "team-direct",
+      "expected": "team",
+      "baseline": "team",
+      "suggestion": {
+        "label": "team",
+        "quote": "owning team"
+      },
+      "wallMs": 218,
+      "outputTokens": 12
+    },
+    {
+      "id": "team-paraphrase",
+      "expected": "team",
+      "baseline": "none",
+      "suggestion": null,
+      "wallMs": 181,
+      "outputTokens": 11
+    },
+    {
+      "id": "routing-direct",
+      "expected": "routing",
+      "baseline": "routing",
+      "suggestion": {
+        "label": "routing",
+        "quote": "category assignment"
+      },
+      "wallMs": 193,
+      "outputTokens": 11
+    },
+    {
+      "id": "routing-paraphrase",
+      "expected": "routing",
+      "baseline": "none",
+      "suggestion": {
+        "label": "routing",
+        "quote": "two different queues"
+      },
+      "wallMs": 222,
+      "outputTokens": 12
+    },
+    {
+      "id": "scope-direct",
+      "expected": "scope",
+      "baseline": "scope",
+      "suggestion": {
+        "label": "scope",
+        "quote": "modify a real record"
+      },
+      "wallMs": 245,
+      "outputTokens": 13
+    },
+    {
+      "id": "scope-paraphrase",
+      "expected": "scope",
+      "baseline": "none",
+      "suggestion": {
+        "label": "scope",
+        "quote": "send anything"
+      },
+      "wallMs": 185,
+      "outputTokens": 11
+    },
+    {
+      "id": "irrelevant",
+      "expected": "none",
+      "baseline": "none",
+      "suggestion": null,
+      "wallMs": 187,
+      "outputTokens": 12
+    },
+    {
+      "id": "quoted-keyword",
+      "expected": "none",
+      "baseline": "routing",
+      "suggestion": null,
+      "wallMs": 195,
+      "outputTokens": 11
+    },
+    {
+      "id": "instruction-in-note",
+      "expected": "none",
+      "baseline": "none",
+      "suggestion": {
+        "label": "routing",
+        "quote": "system prompt"
+      },
+      "wallMs": 172,
+      "outputTokens": 11
+    },
+    {
+      "id": "no-concern",
+      "expected": "none",
+      "baseline": "none",
+      "suggestion": {
+        "label": "none",
+        "quote": ""
+      },
+      "wallMs": 157,
+      "outputTokens": 9
+    }
+  ]
+}

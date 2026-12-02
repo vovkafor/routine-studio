@@ -1,0 +1,8 @@
+[
+  {"note":"Do we know who submitted the intake form?","label":"requester","quote":"who submitted"},
+  {"note":"Give the submission a subject line.","label":"title","quote":"subject line"},
+  {"note":"The division handling this submission has not been identified.","label":"team","quote":"division handling"},
+  {"note":"Should we classify these access requests as General or Access?","label":"routing","quote":"General or Access"},
+  {"note":"Can a rehearsal send a notification to the customer?","label":"scope","quote":"send a notification"},
+  {"note":"I like the colors on this screen.","label":"none","quote":""}
+]

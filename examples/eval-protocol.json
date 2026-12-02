@@ -1,0 +1,7 @@
+{
+  "scope": "Synthetic scenario suite designed independently of the demo recordings. Fixtures exercise the supported grammar and failure policy.",
+  "thresholds": {"planPrecision":1,"planRecall":1,"runDecisionAccuracy":1,"evidenceAccuracy":1,"appliedChanges":0},
+  "runDecisionDenominator": "Cases whose oracle expects a plan",
+  "baseline": "Exact whole-trace groups using raw action JSON (including category values), with three distinct request IDs required",
+  "timing": "Three warm-up passes, then 30 repetitions per case in a single Node process. Measures analysis only; reports median and p95; timing is descriptive."
+}

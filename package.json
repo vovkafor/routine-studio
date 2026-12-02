@@ -1,0 +1,22 @@
+{
+  "name": "routine-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-backed workflow discovery and read-only rehearsal from recorded traces",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "tsc --noEmit",
+    "eval": "node tools/evaluate.mjs",
+    "eval:model": "node tools/advisory.mjs",
+    "test:browser": "node --test tests/browser.spec.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "typescript": "5.9.3"
+  }
+}

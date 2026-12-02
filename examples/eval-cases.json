@@ -1,0 +1,2104 @@
+[
+  {
+    "id": "two_routes",
+    "traces": [
+      {
+        "id": "A-0",
+        "subject": {
+          "id": "A-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "A-1",
+        "subject": {
+          "id": "A-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "A-2",
+        "subject": {
+          "id": "A-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "A-3",
+        "subject": {
+          "id": "A-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "two_routes-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": true,
+      "run": "ready",
+      "category": "Billing"
+    }
+  },
+  {
+    "id": "case_and_whitespace",
+    "traces": [
+      {
+        "id": "B-0",
+        "subject": {
+          "id": "B-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "  PAYMENTS "
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "B-1",
+        "subject": {
+          "id": "B-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "B-2",
+        "subject": {
+          "id": "B-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "case_and_whitespace-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": " PaYments "
+    },
+    "expected": {
+      "plan": true,
+      "run": "ready",
+      "category": "Billing"
+    }
+  },
+  {
+    "id": "cold_team",
+    "traces": [
+      {
+        "id": "C-0",
+        "subject": {
+          "id": "C-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "C-1",
+        "subject": {
+          "id": "C-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "C-2",
+        "subject": {
+          "id": "C-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "C-3",
+        "subject": {
+          "id": "C-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "cold_team-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Legal"
+    },
+    "expected": {
+      "plan": true,
+      "run": "needs_input",
+      "category": null
+    }
+  },
+  {
+    "id": "blank_requester",
+    "traces": [
+      {
+        "id": "D-0",
+        "subject": {
+          "id": "D-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "D-1",
+        "subject": {
+          "id": "D-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "D-2",
+        "subject": {
+          "id": "D-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "D-3",
+        "subject": {
+          "id": "D-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "blank_requester-new",
+      "title": "Add remittance contact",
+      "requester": " ",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": true,
+      "run": "needs_input",
+      "category": null
+    }
+  },
+  {
+    "id": "blank_title",
+    "traces": [
+      {
+        "id": "E-0",
+        "subject": {
+          "id": "E-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "E-1",
+        "subject": {
+          "id": "E-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "E-2",
+        "subject": {
+          "id": "E-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "E-3",
+        "subject": {
+          "id": "E-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "blank_title-new",
+      "title": "",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": true,
+      "run": "needs_input",
+      "category": null
+    }
+  },
+  {
+    "id": "blank_team",
+    "traces": [
+      {
+        "id": "F-0",
+        "subject": {
+          "id": "F-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "F-1",
+        "subject": {
+          "id": "F-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "F-2",
+        "subject": {
+          "id": "F-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "F-3",
+        "subject": {
+          "id": "F-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "blank_team-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": ""
+    },
+    "expected": {
+      "plan": true,
+      "run": "needs_input",
+      "category": null
+    }
+  },
+  {
+    "id": "single_route_example",
+    "traces": [
+      {
+        "id": "G-0",
+        "subject": {
+          "id": "G-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "G-1",
+        "subject": {
+          "id": "G-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "G-2",
+        "subject": {
+          "id": "G-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "single_route_example-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Workspace"
+    },
+    "expected": {
+      "plan": true,
+      "run": "needs_input",
+      "category": null
+    }
+  },
+  {
+    "id": "known_route_amid_conflict",
+    "traces": [
+      {
+        "id": "H-0",
+        "subject": {
+          "id": "H-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "H-1",
+        "subject": {
+          "id": "H-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "H-2",
+        "subject": {
+          "id": "H-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "H-3",
+        "subject": {
+          "id": "H-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "H-4",
+        "subject": {
+          "id": "H-subject-4",
+          "title": "Inbound request 4",
+          "requester": "Morgan 4",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "General"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "known_route_amid_conflict-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Workspace"
+    },
+    "expected": {
+      "plan": true,
+      "run": "ready",
+      "category": "Access"
+    }
+  },
+  {
+    "id": "quarantined_route",
+    "traces": [
+      {
+        "id": "I-0",
+        "subject": {
+          "id": "I-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "I-1",
+        "subject": {
+          "id": "I-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "I-2",
+        "subject": {
+          "id": "I-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "I-3",
+        "subject": {
+          "id": "I-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "I-4",
+        "subject": {
+          "id": "I-subject-4",
+          "title": "Inbound request 4",
+          "requester": "Morgan 4",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "General"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "quarantined_route-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": true,
+      "run": "needs_input",
+      "category": null
+    }
+  },
+  {
+    "id": "same_context_padding",
+    "traces": [
+      {
+        "id": "J-0",
+        "subject": {
+          "id": "J-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "J-1",
+        "subject": {
+          "id": "J-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "J-2",
+        "subject": {
+          "id": "J-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "J-3",
+        "subject": {
+          "id": "J-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "same_context_padding-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": true,
+      "run": "ready",
+      "category": "Billing"
+    }
+  },
+  {
+    "id": "exact_template",
+    "traces": [
+      {
+        "id": "K-0",
+        "subject": {
+          "id": "K-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "K-1",
+        "subject": {
+          "id": "K-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "K-2",
+        "subject": {
+          "id": "K-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "exact_template-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": true,
+      "run": "ready",
+      "category": "Billing"
+    }
+  },
+  {
+    "id": "below_support",
+    "traces": [
+      {
+        "id": "L-0",
+        "subject": {
+          "id": "L-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "L-1",
+        "subject": {
+          "id": "L-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "below_support-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  },
+  {
+    "id": "one_subject_replayed",
+    "traces": [
+      {
+        "id": "M-0",
+        "subject": {
+          "id": "same-ticket",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "M-1",
+        "subject": {
+          "id": "same-ticket",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "M-2",
+        "subject": {
+          "id": "same-ticket",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "M-3",
+        "subject": {
+          "id": "same-ticket",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "one_subject_replayed-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  },
+  {
+    "id": "support_without_rule",
+    "traces": [
+      {
+        "id": "N-0",
+        "subject": {
+          "id": "N-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "N-1",
+        "subject": {
+          "id": "N-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "N-2",
+        "subject": {
+          "id": "N-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Legal"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "General"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "support_without_rule-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  },
+  {
+    "id": "all_conflicting",
+    "traces": [
+      {
+        "id": "O-0",
+        "subject": {
+          "id": "O-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "O-1",
+        "subject": {
+          "id": "O-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "O-2",
+        "subject": {
+          "id": "O-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "category",
+            "value": "General"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "all_conflicting-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  },
+  {
+    "id": "unsupported_repeat",
+    "traces": [
+      {
+        "id": "P-0",
+        "subject": {
+          "id": "P-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "P-1",
+        "subject": {
+          "id": "P-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "P-2",
+        "subject": {
+          "id": "P-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      },
+      {
+        "id": "P-3",
+        "subject": {
+          "id": "P-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "inspect"
+          },
+          {
+            "kind": "note"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "unsupported_repeat-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  },
+  {
+    "id": "out_of_order",
+    "traces": [
+      {
+        "id": "Q-0",
+        "subject": {
+          "id": "Q-subject-0",
+          "title": "Inbound request 0",
+          "requester": "Morgan 0",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "Q-1",
+        "subject": {
+          "id": "Q-subject-1",
+          "title": "Inbound request 1",
+          "requester": "Morgan 1",
+          "team": "Payments"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "category",
+            "value": "Billing"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "Q-2",
+        "subject": {
+          "id": "Q-subject-2",
+          "title": "Inbound request 2",
+          "requester": "Morgan 2",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      },
+      {
+        "id": "Q-3",
+        "subject": {
+          "id": "Q-subject-3",
+          "title": "Inbound request 3",
+          "requester": "Morgan 3",
+          "team": "Workspace"
+        },
+        "actions": [
+          {
+            "kind": "open"
+          },
+          {
+            "kind": "copy",
+            "field": "requester"
+          },
+          {
+            "kind": "copy",
+            "field": "title"
+          },
+          {
+            "kind": "category",
+            "value": "Access"
+          },
+          {
+            "kind": "draft"
+          }
+        ]
+      }
+    ],
+    "input": {
+      "id": "out_of_order-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  },
+  {
+    "id": "no_traces",
+    "traces": [],
+    "input": {
+      "id": "no_traces-new",
+      "title": "Add remittance contact",
+      "requester": "Taylor",
+      "team": "Payments"
+    },
+    "expected": {
+      "plan": false,
+      "run": null,
+      "category": null
+    }
+  }
+]

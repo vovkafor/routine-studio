@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "minSupport": 3,
+    "minRuleExamples": 2,
+    "minLength": 3
+  },
+  "source": [
+    {
+      "id": "REC-01",
+      "subject": {
+        "id": "RQ-1042",
+        "title": "Update billing contact",
+        "requester": "Jordan Lee",
+        "team": "Finance"
+      },
+      "actions": [
+        {
+          "kind": "open"
+        },
+        {
+          "kind": "copy",
+          "field": "title"
+        },
+        {
+          "kind": "copy",
+          "field": "requester"
+        },
+        {
+          "kind": "category",
+          "value": "Billing"
+        },
+        {
+          "kind": "draft"
+        }
+      ]
+    },
+    {
+      "id": "REC-02",
+      "subject": {
+        "id": "RQ-1048",
+        "title": "Fix invoice address",
+        "requester": "Maya Chen",
+        "team": "Finance"
+      },
+      "actions": [
+        {
+          "kind": "open"
+        },
+        {
+          "kind": "copy",
+          "field": "title"
+        },
+        {
+          "kind": "copy",
+          "field": "requester"
+        },
+        {
+          "kind": "category",
+          "value": "Billing"
+        },
+        {
+          "kind": "draft"
+        }
+      ]
+    },
+    {
+      "id": "REC-03",
+      "subject": {
+        "id": "RQ-1051",
+        "title": "Request a workspace seat",
+        "requester": "Sam Rivera",
+        "team": "IT"
+      },
+      "actions": [
+        {
+          "kind": "open"
+        },
+        {
+          "kind": "copy",
+          "field": "title"
+        },
+        {
+          "kind": "copy",
+          "field": "requester"
+        },
+        {
+          "kind": "category",
+          "value": "Access"
+        },
+        {
+          "kind": "draft"
+        }
+      ]
+    },
+    {
+      "id": "REC-04",
+      "subject": {
+        "id": "RQ-1059",
+        "title": "Restore reporting access",
+        "requester": "Drew Patel",
+        "team": "IT"
+      },
+      "actions": [
+        {
+          "kind": "open"
+        },
+        {
+          "kind": "copy",
+          "field": "title"
+        },
+        {
+          "kind": "copy",
+          "field": "requester"
+        },
+        {
+          "kind": "category",
+          "value": "Access"
+        },
+        {
+          "kind": "draft"
+        }
+      ]
+    },
+    {
+      "id": "REC-05",
+      "subject": {
+        "id": "RQ-1061",
+        "title": "Review recent timeline",
+        "requester": "Alex Morgan",
+        "team": "Operations"
+      },
+      "actions": [
+        {
+          "kind": "open"
+        },
+        {
+          "kind": "inspect"
+        },
+        {
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "analysis": {
+    "patterns": [
+      {
+        "steps": [
+          "open",
+          "copy:title",
+          "copy:requester",
+          "category",
+          "draft"
+        ],
+        "support": 4,
+        "occurrences": [
+          {
+            "traceId": "REC-01",
+            "subjectId": "RQ-1042",
+            "offset": 0
+          },
+          {
+            "traceId": "REC-02",
+            "subjectId": "RQ-1048",
+            "offset": 0
+          },
+          {
+            "traceId": "REC-03",
+            "subjectId": "RQ-1051",
+            "offset": 0
+          },
+          {
+            "traceId": "REC-04",
+            "subjectId": "RQ-1059",
+            "offset": 0
+          }
+        ]
+      }
+    ],
+    "plan": {
+      "version": 1,
+      "support": 4,
+      "steps": [
+        {
+          "operation": {
+            "kind": "open"
+          },
+          "evidence": [
+            {
+              "traceId": "REC-01",
+              "actionIndex": 0
+            },
+            {
+              "traceId": "REC-02",
+              "actionIndex": 0
+            },
+            {
+              "traceId": "REC-03",
+              "actionIndex": 0
+            },
+            {
+              "traceId": "REC-04",
+              "actionIndex": 0
+            }
+          ]
+        },
+        {
+          "operation": {
+            "kind": "copy",
+            "field": "title"
+          },
+          "evidence": [
+            {
+              "traceId": "REC-01",
+              "actionIndex": 1
+            },
+            {
+              "traceId": "REC-02",
+              "actionIndex": 1
+            },
+            {
+              "traceId": "REC-03",
+              "actionIndex": 1
+            },
+            {
+              "traceId": "REC-04",
+              "actionIndex": 1
+            }
+          ]
+        },
+        {
+          "operation": {
+            "kind": "copy",
+            "field": "requester"
+          },
+          "evidence": [
+            {
+              "traceId": "REC-01",
+              "actionIndex": 2
+            },
+            {
+              "traceId": "REC-02",
+              "actionIndex": 2
+            },
+            {
+              "traceId": "REC-03",
+              "actionIndex": 2
+            },
+            {
+              "traceId": "REC-04",
+              "actionIndex": 2
+            }
+          ]
+        },
+        {
+          "operation": {
+            "kind": "category",
+            "rules": [
+              {
+                "team": "finance",
+                "category": "Billing",
+                "examples": [
+                  "RQ-1042",
+                  "RQ-1048"
+                ]
+              },
+              {
+                "team": "it",
+                "category": "Access",
+                "examples": [
+                  "RQ-1051",
+                  "RQ-1059"
+                ]
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "traceId": "REC-01",
+              "actionIndex": 3
+            },
+            {
+              "traceId": "REC-02",
+              "actionIndex": 3
+            },
+            {
+              "traceId": "REC-03",
+              "actionIndex": 3
+            },
+            {
+              "traceId": "REC-04",
+              "actionIndex": 3
+            }
+          ]
+        },
+        {
+          "operation": {
+            "kind": "draft"
+          },
+          "evidence": [
+            {
+              "traceId": "REC-01",
+              "actionIndex": 4
+            },
+            {
+              "traceId": "REC-02",
+              "actionIndex": 4
+            },
+            {
+              "traceId": "REC-03",
+              "actionIndex": 4
+            },
+            {
+              "traceId": "REC-04",
+              "actionIndex": 4
+            }
+          ]
+        }
+      ]
+    },
+    "reason": null
+  },
+  "run": {
+    "input": {
+      "id": "RQ-1073",
+      "title": "Send invoice to new address",
+      "requester": "Casey Brooks",
+      "team": "Finance"
+    },
+    "status": "ready",
+    "questions": [],
+    "steps": [
+      {
+        "index": 0,
+        "label": "Open request",
+        "state": "simulated",
+        "detail": "Load RQ-1073 from the supplied input."
+      },
+      {
+        "index": 1,
+        "label": "Copy title",
+        "state": "simulated",
+        "detail": "Send invoice to new address"
+      },
+      {
+        "index": 2,
+        "label": "Copy requester",
+        "state": "simulated",
+        "detail": "Casey Brooks"
+      },
+      {
+        "index": 3,
+        "label": "Assign category",
+        "state": "simulated",
+        "detail": "Billing · supported by RQ-1042, RQ-1048"
+      },
+      {
+        "index": 4,
+        "label": "Prepare draft",
+        "state": "simulated",
+        "detail": "Preview a prepared draft with the captured fields."
+      }
+    ],
+    "applied": false,
+    "expected": {
+      "draft": {
+        "title": "Send invoice to new address",
+        "requester": "Casey Brooks",
+        "category": "Billing"
+      },
+      "status": "prepared"
+    }
+  }
+}

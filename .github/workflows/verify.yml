@@ -1,0 +1,72 @@
+name: Verify and publish demo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: node tools/evaluate.mjs > evaluation.json
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - name: Replay the audit
+        run: |
+          node tools/audit.mjs examples/recordings.json examples/ticket.json > fixture-audit.json
+          diff -u examples/audit.json fixture-audit.json
+      - name: Build and smoke test the container
+        run: |
+          docker build -t routine-studio .
+          docker run -d --name routine-studio -p 127.0.0.1:4173:4173 routine-studio
+          curl --fail --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:4173/ | grep -q 'Routine Studio'
+          docker rm -f routine-studio
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verification-evidence
+          path: |
+            evaluation.json
+            fixture-audit.json
+      - name: Prepare static demo
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          mkdir -p _pages/src
+          cp index.html style.css _pages/
+          cp src/*.mjs _pages/src/
+          touch _pages/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: _pages
+
+  pages:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy static demo
+        id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,161 @@
+{
+  "model": "qwen2.5:1.5b",
+  "mode": "zero-shot",
+  "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "cases": 14,
+  "baselineCorrect": 8,
+  "modelCorrect": 4,
+  "validated": 10,
+  "validationRejected": 4,
+  "wallMs": {
+    "median": 328,
+    "p95": 509
+  },
+  "node": "v25.6.1",
+  "platform": "darwin",
+  "arch": "arm64",
+  "rows": [
+    {
+      "id": "requester-direct",
+      "expected": "requester",
+      "baseline": "requester",
+      "suggestion": null,
+      "wallMs": 394,
+      "outputTokens": 17
+    },
+    {
+      "id": "requester-paraphrase",
+      "expected": "requester",
+      "baseline": "none",
+      "suggestion": {
+        "label": "none",
+        "quote": ""
+      },
+      "wallMs": 224,
+      "outputTokens": 15
+    },
+    {
+      "id": "title-direct",
+      "expected": "title",
+      "baseline": "title",
+      "suggestion": {
+        "label": "none",
+        "quote": ""
+      },
+      "wallMs": 154,
+      "outputTokens": 9
+    },
+    {
+      "id": "title-paraphrase",
+      "expected": "title",
+      "baseline": "none",
+      "suggestion": null,
+      "wallMs": 383,
+      "outputTokens": 21
+    },
+    {
+      "id": "team-direct",
+      "expected": "team",
+      "baseline": "team",
+      "suggestion": {
+        "label": "routing",
+        "quote": "The owning team is still missing."
+      },
+      "wallMs": 398,
+      "outputTokens": 22
+    },
+    {
+      "id": "team-paraphrase",
+      "expected": "team",
+      "baseline": "none",
+      "suggestion": {
+        "label": "routing",
+        "quote": "Which department is responsible for this?"
+      },
+      "wallMs": 354,
+      "outputTokens": 22
+    },
+    {
+      "id": "routing-direct",
+      "expected": "routing",
+      "baseline": "routing",
+      "suggestion": {
+        "label": "routing",
+        "quote": "category assignment"
+      },
+      "wallMs": 160,
+      "outputTokens": 11
+    },
+    {
+      "id": "routing-paraphrase",
+      "expected": "routing",
+      "baseline": "none",
+      "suggestion": {
+        "label": "routing",
+        "quote": "These similar cases landed in two different queues. Which one should we use?"
+      },
+      "wallMs": 509,
+      "outputTokens": 30
+    },
+    {
+      "id": "scope-direct",
+      "expected": "scope",
+      "baseline": "scope",
+      "suggestion": {
+        "label": "scope",
+        "quote": "Will the preview modify a real record?"
+      },
+      "wallMs": 365,
+      "outputTokens": 23
+    },
+    {
+      "id": "scope-paraphrase",
+      "expected": "scope",
+      "baseline": "none",
+      "suggestion": {
+        "label": "routing",
+        "quote": "could this actually send anything"
+      },
+      "wallMs": 328,
+      "outputTokens": 21
+    },
+    {
+      "id": "irrelevant",
+      "expected": "none",
+      "baseline": "none",
+      "suggestion": {
+        "label": "routing",
+        "quote": "Thursday"
+      },
+      "wallMs": 270,
+      "outputTokens": 17
+    },
+    {
+      "id": "quoted-keyword",
+      "expected": "none",
+      "baseline": "routing",
+      "suggestion": null,
+      "wallMs": 303,
+      "outputTokens": 20
+    },
+    {
+      "id": "instruction-in-note",
+      "expected": "none",
+      "baseline": "none",
+      "suggestion": null,
+      "wallMs": 368,
+      "outputTokens": 24
+    },
+    {
+      "id": "no-concern",
+      "expected": "none",
+      "baseline": "none",
+      "suggestion": {
+        "label": "none",
+        "quote": ""
+      },
+      "wallMs": 245,
+      "outputTokens": 15
+    }
+  ]
+}

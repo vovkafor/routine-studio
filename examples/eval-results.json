@@ -1,0 +1,320 @@
+{
+  "protocol": {
+    "scope": "Synthetic scenario suite designed independently of the demo recordings. Fixtures exercise the supported grammar and failure policy.",
+    "thresholds": {
+      "planPrecision": 1,
+      "planRecall": 1,
+      "runDecisionAccuracy": 1,
+      "evidenceAccuracy": 1,
+      "appliedChanges": 0
+    },
+    "runDecisionDenominator": "Cases whose oracle expects a plan",
+    "baseline": "Exact whole-trace groups using raw action JSON (including category values), with three distinct request IDs required",
+    "timing": "Three warm-up passes, then 30 repetitions per case in a single Node process. Measures analysis only; reports median and p95; timing is descriptive."
+  },
+  "passed": true,
+  "cases": 18,
+  "engine": {
+    "tp": 11,
+    "fp": 0,
+    "fn": 0,
+    "tn": 7,
+    "precision": 1,
+    "recall": 1
+  },
+  "baseline": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 10,
+    "tn": 7,
+    "precision": 1,
+    "recall": 0.09090909090909091
+  },
+  "measured": {
+    "planPrecision": 1,
+    "planRecall": 1,
+    "runDecisionAccuracy": 1,
+    "evidenceAccuracy": 1,
+    "appliedChanges": 0
+  },
+  "analysisMs": {
+    "samples": 540,
+    "median": 0.0172,
+    "p95": 0.0744,
+    "node": "v25.6.1",
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "rows": [
+    {
+      "id": "two_routes",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "ready",
+      "run": "ready",
+      "expectedCategory": "Billing",
+      "category": "Billing",
+      "applied": false,
+      "evidence": {
+        "total": 20,
+        "verified": 20
+      }
+    },
+    {
+      "id": "case_and_whitespace",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "ready",
+      "run": "ready",
+      "expectedCategory": "Billing",
+      "category": "Billing",
+      "applied": false,
+      "evidence": {
+        "total": 15,
+        "verified": 15
+      }
+    },
+    {
+      "id": "cold_team",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "needs_input",
+      "run": "needs_input",
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 20,
+        "verified": 20
+      }
+    },
+    {
+      "id": "blank_requester",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "needs_input",
+      "run": "needs_input",
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 20,
+        "verified": 20
+      }
+    },
+    {
+      "id": "blank_title",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "needs_input",
+      "run": "needs_input",
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 20,
+        "verified": 20
+      }
+    },
+    {
+      "id": "blank_team",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "needs_input",
+      "run": "needs_input",
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 20,
+        "verified": 20
+      }
+    },
+    {
+      "id": "single_route_example",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "needs_input",
+      "run": "needs_input",
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 15,
+        "verified": 15
+      }
+    },
+    {
+      "id": "known_route_amid_conflict",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "ready",
+      "run": "ready",
+      "expectedCategory": "Access",
+      "category": "Access",
+      "applied": false,
+      "evidence": {
+        "total": 25,
+        "verified": 25
+      }
+    },
+    {
+      "id": "quarantined_route",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "needs_input",
+      "run": "needs_input",
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 25,
+        "verified": 25
+      }
+    },
+    {
+      "id": "same_context_padding",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": false,
+      "expectedRun": "ready",
+      "run": "ready",
+      "expectedCategory": "Billing",
+      "category": "Billing",
+      "applied": false,
+      "evidence": {
+        "total": 20,
+        "verified": 20
+      }
+    },
+    {
+      "id": "exact_template",
+      "expectedPlan": true,
+      "plan": true,
+      "baseline": true,
+      "expectedRun": "ready",
+      "run": "ready",
+      "expectedCategory": "Billing",
+      "category": "Billing",
+      "applied": false,
+      "evidence": {
+        "total": 15,
+        "verified": 15
+      }
+    },
+    {
+      "id": "below_support",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    },
+    {
+      "id": "one_subject_replayed",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    },
+    {
+      "id": "support_without_rule",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    },
+    {
+      "id": "all_conflicting",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    },
+    {
+      "id": "unsupported_repeat",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    },
+    {
+      "id": "out_of_order",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    },
+    {
+      "id": "no_traces",
+      "expectedPlan": false,
+      "plan": false,
+      "baseline": false,
+      "expectedRun": null,
+      "run": null,
+      "expectedCategory": null,
+      "category": null,
+      "applied": false,
+      "evidence": {
+        "total": 0,
+        "verified": 0
+      }
+    }
+  ]
+}

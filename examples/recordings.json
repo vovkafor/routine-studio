@@ -1,0 +1,138 @@
+[
+  {
+    "id": "REC-01",
+    "subject": {
+      "id": "RQ-1042",
+      "title": "Update billing contact",
+      "requester": "Jordan Lee",
+      "team": "Finance"
+    },
+    "actions": [
+      {
+        "kind": "open"
+      },
+      {
+        "kind": "copy",
+        "field": "title"
+      },
+      {
+        "kind": "copy",
+        "field": "requester"
+      },
+      {
+        "kind": "category",
+        "value": "Billing"
+      },
+      {
+        "kind": "draft"
+      }
+    ]
+  },
+  {
+    "id": "REC-02",
+    "subject": {
+      "id": "RQ-1048",
+      "title": "Fix invoice address",
+      "requester": "Maya Chen",
+      "team": "Finance"
+    },
+    "actions": [
+      {
+        "kind": "open"
+      },
+      {
+        "kind": "copy",
+        "field": "title"
+      },
+      {
+        "kind": "copy",
+        "field": "requester"
+      },
+      {
+        "kind": "category",
+        "value": "Billing"
+      },
+      {
+        "kind": "draft"
+      }
+    ]
+  },
+  {
+    "id": "REC-03",
+    "subject": {
+      "id": "RQ-1051",
+      "title": "Request a workspace seat",
+      "requester": "Sam Rivera",
+      "team": "IT"
+    },
+    "actions": [
+      {
+        "kind": "open"
+      },
+      {
+        "kind": "copy",
+        "field": "title"
+      },
+      {
+        "kind": "copy",
+        "field": "requester"
+      },
+      {
+        "kind": "category",
+        "value": "Access"
+      },
+      {
+        "kind": "draft"
+      }
+    ]
+  },
+  {
+    "id": "REC-04",
+    "subject": {
+      "id": "RQ-1059",
+      "title": "Restore reporting access",
+      "requester": "Drew Patel",
+      "team": "IT"
+    },
+    "actions": [
+      {
+        "kind": "open"
+      },
+      {
+        "kind": "copy",
+        "field": "title"
+      },
+      {
+        "kind": "copy",
+        "field": "requester"
+      },
+      {
+        "kind": "category",
+        "value": "Access"
+      },
+      {
+        "kind": "draft"
+      }
+    ]
+  },
+  {
+    "id": "REC-05",
+    "subject": {
+      "id": "RQ-1061",
+      "title": "Review recent timeline",
+      "requester": "Alex Morgan",
+      "team": "Operations"
+    },
+    "actions": [
+      {
+        "kind": "open"
+      },
+      {
+        "kind": "inspect"
+      },
+      {
+        "kind": "note"
+      }
+    ]
+  }
+]
