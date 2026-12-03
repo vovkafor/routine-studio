@@ -1,10 +1,20 @@
 # Routine Studio
 
-**Turn demonstrations into a workflow you can inspect before anyone runs it.**
+**English** · [Українська](README.uk.md) · [Русский](README.ru.md)
 
-Routine Studio watches only the actions you explicitly record in a synthetic request inbox. It detects a repeated sequence, proposes a typed workflow with evidence for each step, and rehearses it on a new request. A missing requester or unknown category pauses the rehearsal and shows the question that needs answering.
+**Show a task a few times. Get a proposed workflow and rehearse it on a new request.**
 
-[Open the demo](https://vovkafor.github.io/routine-studio/) · [Architecture](docs/architecture.md) · [Example audit](examples/audit.json) · [Verification](https://github.com/vovkafor/routine-studio/actions/workflows/verify.yml)
+[**Try the interactive demo →**](https://vovkafor.github.io/routine-studio/) · [Run locally](#run-it) · [Evidence and limits](examples/eval-results.json)
+
+[![Five discovered steps with links to the recorded actions that support them](docs/images/discovery.png)](https://vovkafor.github.io/routine-studio/)
+
+## What to look for
+
+Load sample recordings to discover a **five-step workflow**. Open the evidence behind a step, then run the preview with a missing requester. The rehearsal stops and asks for the missing information before any subsequent step can run.
+
+## How it works
+
+Explicit recordings → find repeated sequences → propose a typed workflow → rehearse with new inputs.
 
 ```mermaid
 flowchart LR
@@ -17,7 +27,15 @@ flowchart LR
     O --> A
 ```
 
-![Discovery workspace showing the five proposed steps and their source actions](docs/images/discovery.png)
+## Where it helps
+
+Turn repetitive back-office work into a candidate automation while keeping the person doing the work in control of the proposed steps.
+
+## What I verified
+
+The synthetic suite found **11/11** expected plans with **0 false positives across 7 negative cases** and made zero writes. Sequence discovery is deterministic. The optional local model handles notes from reviewers separately.
+
+[Dry run screenshot](docs/images/dry-run.png) · [Example audit](examples/audit.json)
 
 ## Demo in one minute
 
