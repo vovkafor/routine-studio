@@ -4,9 +4,15 @@
 
 **Покажіть завдання кілька разів. Отримайте запропонований процес і перевірте його на новій заявці.**
 
-[**Спробувати інтерактивне демо →**](https://vovkafor.github.io/routine-studio/) · [Локальний запуск](README.md#run-it) · [Докази й обмеження](examples/eval-results.json)
+[**Інтерактивне демо →**](https://vovkafor.github.io/routine-studio/showcase/?project=routine-studio&lang=uk) · [Відеоогляд](docs/media/walkthrough.webm) · [Локальний запуск](#локальний-запуск)
 
-[![Відкрити перегляд · Routine Studio](docs/images/discovery.png)](https://vovkafor.github.io/routine-studio/)
+| **11/11** | **0/7** | **0** |
+| --- | --- | --- |
+| Знайдені очікувані плани | Хибні спрацювання | Змін під час репетиції |
+
+[![Відкрити перегляд · Routine Studio](docs/images/discovery.png)](https://vovkafor.github.io/routine-studio/showcase/?project=routine-studio&lang=uk)
+
+[Докази вимірювань](examples/eval-results.json)
 
 ## Що подивитися в демо
 
@@ -24,12 +30,29 @@
 
 Синтетичний набір дав **11/11** очікуваних планів, **0 хибних спрацювань у 7 негативних випадках** і жодного запису. Послідовності знаходить детермінований алгоритм. Локальна модель окремо аналізує нотатки рев’юерів.
 
+## Огляд проєкту
+
+[Відеоогляд](docs/media/walkthrough.webm) · [Інтерактивне демо](https://vovkafor.github.io/routine-studio/showcase/?project=routine-studio&lang=uk)
+
 ## Локальний запуск
 
-Потрібен Node.js 22+. Відкрийте http://127.0.0.1:4173.
+Node.js 22+. Відкрийте http://127.0.0.1:4173. Завантажте записи, відкрийте доказ, перейдіть у Dry run і виберіть Missing requester. У тестовій скриньці можна самостійно записати процес через Record actions.
 
 ```sh
 npm start
 ```
 
-[Технічний посібник англійською](README.md#run-it)
+## Відтворення перевірок
+
+```sh
+npm ci
+npm run check
+npm test
+npm run eval
+```
+
+## Як читати результати
+
+Пошук працює із явно записаними діями в тестовій скриньці. Симулятор не застосовує змін. Окремий необов’язковий експеримент використовує локальну модель для класифікації нотаток рев’юерів. Модель не має доступу до виконання процесу.
+
+[Технічний посібник](docs/architecture.md)

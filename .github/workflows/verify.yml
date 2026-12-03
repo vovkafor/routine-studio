@@ -55,6 +55,7 @@ jobs:
           mkdir -p _pages/src
           cp index.html style.css _pages/
           cp src/*.mjs _pages/src/
+          cp -r showcase _pages/showcase
           touch _pages/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

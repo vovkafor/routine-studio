@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Engineering · Interactive demos</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#111417;color:#e7eee9;--edge:#3b4a45;--accent:#b4f6ca}
+*{box-sizing:border-box}body{margin:0}main{max-width:920px;margin:auto;padding:24px 20px 48px}
+header,nav{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}header{justify-content:space-between;border-bottom:1px solid var(--edge);padding-bottom:1rem}
+a{color:var(--accent)}a:focus-visible,button:focus-visible{outline:3px solid #f9da9c;outline-offset:3px}button{font:inherit;color:inherit;background:#202922;border:1px solid var(--edge);padding:.55rem .85rem;border-radius:.55rem;cursor:pointer}button[aria-pressed=true]{background:var(--accent);color:#102017;border-color:var(--accent)}h1{font-size:clamp(2rem,8vw,4.1rem);letter-spacing:-.055em;line-height:1.06;margin:2.15rem 0 .75rem}h2{margin:.1rem 0 .45rem}p{max-width:72ch}header a{font-weight:700;text-decoration:none}.intro{color:#c5d8cd}.board{margin:1.5rem 0;padding:1.2rem;border:1px solid var(--edge);border-radius:1rem;background:#19201e}.result{margin-top:1rem;padding:1rem;border-left:3px solid var(--accent);background:#101815;min-height:7rem}.links,.links li{display:flex;gap:.65rem;flex-wrap:wrap;padding:0;list-style:none}.hint{color:#bdcec6;font-size:.92rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:1rem}.grid a{padding:1.2rem;border:1px solid var(--edge);border-radius:.7rem;text-decoration:none;font-weight:700;background:#19201e}
+</style>
+<main>
+<header><a id="home" href="./">AI Engineering</a><nav id="language" aria-label="Language"></nav></header>
+<h1 id="title"></h1>
+<p id="intro" class="intro"></p>
+<section class="board" id="board" hidden>
+<h2 id="choose"></h2>
+<nav id="scenarios"></nav>
+<div id="result" class="result" aria-live="polite"></div>
+<p id="hint" class="hint"></p>
+<ul class="links" id="links"></ul>
+</section>
+<nav class="grid" id="projects" aria-label="Projects"></nav>
+<noscript>This interactive exhibit requires JavaScript. · Потрібен JavaScript. · Требуется JavaScript.</noscript>
+</main>
+<script type="module" src="./showcase.mjs"></script>
+</html>
