@@ -6,6 +6,10 @@
 
 [**Interactive demo →**](https://vovkafor.github.io/routine-studio/showcase/?project=routine-studio&lang=en) · [Video walkthrough](docs/media/walkthrough.webm) · [Run locally](#run-locally)
 
+## Why I built it
+
+I was curious whether showing a routine several times could be easier than writing out every rule in advance. I built a tool that proposes a process from explicit recordings, links every step back to examples, and lets someone rehearse it on a fresh request before using it.
+
 | **11/11** | **0/7** | **0** |
 | --- | --- | --- |
 | Expected plans found | False positives on negative cases | Changes applied in rehearsal |
@@ -13,6 +17,10 @@
 [![Five discovered steps with links to the recorded actions that support them](docs/images/discovery.png)](https://vovkafor.github.io/routine-studio/showcase/?project=routine-studio&lang=en)
 
 [Measurement evidence](examples/eval-results.json)
+
+## Results at a glance
+
+![Expected workflows found](docs/portfolio-evidence.en.svg)
 
 ## What to look for
 
